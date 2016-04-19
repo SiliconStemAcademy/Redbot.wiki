@@ -1,6 +1,7 @@
-#Course Objectives
+#Course Objectives 
 
 ###CHALLENGES
+
 Command 00: The Blank Sketch  
 Command 01: The Help File  
 Command 02: Making an LED Blink
