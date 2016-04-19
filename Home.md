@@ -4,7 +4,7 @@
 
 Command 00: The Blank Sketch  
 Command 01: The Help File  
-Command 02: Making an LED Blink
+Command 02: Making an LED Blink  
 Command 03: Using the Buzzer                                      //make a song  
 Command 04: Basic Movement                                        //square dance  
 Command 05: Movement w Inputs                                     //tape maze  
