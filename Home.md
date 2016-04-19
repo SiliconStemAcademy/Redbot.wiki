@@ -7,10 +7,11 @@ Command 01: The Help File
 Command 02: Making an LED Blink  
 Command 03: Using the Buzzer                                      //make a song  
 Command 04: Basic Movement
-Command 05: Chaining commands                                     //square dance  
-Command 05: Movement w Inputs                                     //tape maze  
-Command 06: Advanced Movement w Encoders                          //Detailed marker drawing  
-Command 07: Obstacle Avoidance and Navigation w Touch Sensors     //Walled maze  
-Command 08: Line Following/Avoiding w IR Sensors                  //Tron lightcycles game  //Line following maze  
-Command 09: Sensing Tilt and Angle w/ the Accelerometer           //sing a song when traveling up-hill  
-Command 10: Controlling Your Redbot Wirelessly                    //build a cool web interface  
+Command 05: Chaining Commands                                     //square dance  
+Command 06: Start on Button Press
+Command 07: Movement w Inputs                                     //tape maze  
+Command 08: Advanced Movement w Encoders                          //Detailed marker drawing  
+Command 09: Obstacle Avoidance and Navigation w Touch Sensors     //Walled maze  
+Command 10: Line Following/Avoiding w IR Sensors                  //Tron lightcycles game  //Line following maze  
+Command 11: Sensing Tilt and Angle w/ the Accelerometer           //sing a song when traveling up-hill  
+Command 12: Controlling Your Redbot Wirelessly                    //build a cool web interface  
