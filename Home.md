@@ -9,9 +9,9 @@ Command 03: Using the Buzzer                                      //make a song
 Command 04: Basic Movement  
 Command 05: Chaining Commands                                     
 Command 06: Start on Button Press            //square dance  
-Command 00: Display Arguments                                   
-Command 07: Movement w Inputs          
-Command 00: Chaining commands from the serial monitor               //tape maze  
+Command 00: Display Arguments    
+Command 00: Chaining commands from the serial monitor               //tape maze                                
+Command 07: Movement w Inputs           
 // Command 00: Write program to EEPROM???                      
 Command 08: Advanced Movement w Encoders                          //perfect distance //Detailed marker drawing  
 Command 09: Obstacle Avoidance and Navigation w Touch Sensors     //Walled maze  
