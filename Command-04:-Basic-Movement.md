@@ -1,10 +1,10 @@
 #Command 04: Basic Movement
     void forward(int arg_cnt, char **args)
-{
-	motors.drive(100);
-	delay(1000);
-	motors.coast();
-}
+    {
+	    motors.drive(100);
+	    delay(1000);
+	    motors.coast();
+    }
 void reverse(int arg_cnt, char **args)
 {
 	motors.drive(-100);
