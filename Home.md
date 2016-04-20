@@ -8,7 +8,7 @@ Command 02: Making an LED Blink
 Command 03: Using the Buzzer                                      //make a song  
 Command 04: Basic Movement  
 Command 05: Chaining Commands                                     
-Command 06: Start on Button Press            //square dance
+Command 06: Start on Button Press            //square dance  
 Command 00: Display Arguments                                   
 Command 07: Movement w Inputs          
 Command 00: Chaining commands from the serial monitor               //tape maze  
