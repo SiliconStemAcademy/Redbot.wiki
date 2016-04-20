@@ -13,7 +13,7 @@ Command 00: Display Arguments
 Command 07: Movement w Inputs          
 Command 00: Chaining commands from the serial monitor               //tape maze  
 // Command 00: Write program to EEPROM???                      
-Command 08: Advanced Movement w Encoders                          //Detailed marker drawing  
+Command 08: Advanced Movement w Encoders                          //perfect distance //Detailed marker drawing  
 Command 09: Obstacle Avoidance and Navigation w Touch Sensors     //Walled maze  
 Command 10: Line Following/Avoiding w IR Sensors                  //Tron lightcycles game  //Line following maze  
 Command 11: Sensing Tilt and Angle w/ the Accelerometer           //sing a song when traveling up-hill  
