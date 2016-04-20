@@ -1,5 +1,7 @@
 #Command 04: Basic Movement  
-    cmd.Add("forward",forward);  
+    RedBotMotors motors; //put this at the top of your code
+
+    cmd.Add("forward",forward);    //this goes in your void setup()
 
     void forward(int arg_cnt, char **args)
     {
