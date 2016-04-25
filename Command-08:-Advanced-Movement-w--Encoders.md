@@ -3,7 +3,65 @@
     int countsPerRev = 192;   // 4 pairs of N-S x 48:1 gearbox = 192 ticks per wheel rev   
     float wheelDiam = 2.56;  // diam = 65mm / 25.4 mm/in
     float wheelCirc = PI*wheelDiam;  // Redbot wheel circumference = pi*D  
+#####Use this function to make Redbot move a certain distance in inches (perfect distance competition)
+    void driveInches(int distance, int motorPower)
+    {
+	long rCount = 0;
+	long targetCount;
+	float numRev;
+	
+	numRev = distance / wheelCirc;  // calculate the target # of rotations
+	targetCount = numRev * countsPerRev;    // calculate the target count
+	
+	encoder.clearEnc(BOTH);    // clear the encoder count
+	delay(100);  // short delay before starting the motors.
+  
+	motors.drive(motorPower);  // start motors 
 
+	while ((rCount < targetCount))
+	{
+		// while the right encoder is less than the target count wait -- this is a holding loop.
+		rCount = encoder.getTicks(RIGHT);
+		
+		motors.drive(motorPower);
+	
+		delay(50);  // short delay to give motors a chance to respond.
+	}
+	// now apply "brakes" to stop the motors.
+	motors.brake();  
+    }
+	        
+  
+#####Use this function to make the redbot turn a certain amount in degrees. (redbot as seconds hand competition)  
+    void turnDegreees(int degrees, int motorPower)
+    {
+    	float wheelbase = 6.181;
+    	float turnCircumfrence = wheelbase*PI;
+    	long rCount = 0;
+    	long targetCount;
+    	float numRev;
+   	
+	numRev = (((degrees/360)*turnCircumfrence) / wheelCirc);  // calculate the target # of rotations
+	targetCount = numRev * countsPerRev;    // calculate the target count
+	
+	encoder.clearEnc(BOTH);    // clear the encoder count
+	delay(100);  // short delay before starting the motors.
+  
+	motors.pivot(motorPower);  // start motors 
+
+	while ((rCount < targetCount))
+	{
+		// while the right encoder is less than the target count wait -- this is a holding loop.
+		rCount = encoder.getTicks(RIGHT);
+		
+		motors.drive(motorPower);
+	
+		delay(50);  // short delay to give motors a chance to respond.
+	}
+	// now apply "brakes" to stop the motors.
+	motors.brake();
+    }
+  
 #####Make Redbot move in a straight line by using the encoders to self compensate for irregularities in the motors.  
     
  
@@ -16,7 +74,6 @@
     
       // variables for tracking the left and right encoder counts
       long prevlCount, prevrCount;
-    
       long lDiff, rDiff;  // diff between current encoder count and previous count
     
       // variables for setting left and right motor power
@@ -29,8 +86,6 @@
       numRev = distance / wheelCirc;  // calculate the target # of rotations
       targetCount = numRev * countsPerRev;    // calculate the target count
     
-      
-      
       encoder.clearEnc(BOTH);    // clear the encoder count
       delay(100);  // short delay before starting the motors.
       
@@ -70,64 +125,7 @@
       // now apply "brakes" to stop the motors.
       motors.brake();  
     }
-#####Use this function to make Redbot move a certain distance in inches (perfect distance competition)
-    void driveInches(int distance, int motorPower)
-    {
-	long rCount = 0;
-	long targetCount;
-	float numRev;
-	
-	numRev = distance / wheelCirc;  // calculate the target # of rotations
-	targetCount = numRev * countsPerRev;    // calculate the target count
-	
-	encoder.clearEnc(BOTH);    // clear the encoder count
-	delay(100);  // short delay before starting the motors.
-  
-	motors.drive(motorPower);  // start motors 
 
-	while ((rCount < targetCount))
-	{
-		// while the right encoder is less than the target count wait -- this is a holding loop.
-		rCount = encoder.getTicks(RIGHT);
-		
-		motors.drive(motorPower);
-	
-		delay(50);  // short delay to give motors a chance to respond.
-	}
-	// now apply "brakes" to stop the motors.
-	motors.brake();  
-    }
-	        
-
-#####Use this function to make the redbot turn a certain amount in degrees. (redbot as seconds hand competition)  
-    void turnDegreees(int degrees, int motorPower)
-    {
-    	float wheelbase = 6.181;
-    	float turnCircumfrence = wheelbase*PI;
-    	long rCount = 0;
-    	long targetCount;
-    	float numRev;
-   	
-	numRev = (((degrees/360)*turnCircumfrence) / wheelCirc);  // calculate the target # of rotations
-	targetCount = numRev * countsPerRev;    // calculate the target count
-	
-	encoder.clearEnc(BOTH);    // clear the encoder count
-	delay(100);  // short delay before starting the motors.
-  
-	motors.pivot(motorPower);  // start motors 
-
-	while ((rCount < targetCount))
-	{
-		// while the right encoder is less than the target count wait -- this is a holding loop.
-		rCount = encoder.getTicks(RIGHT);
-		
-		motors.drive(motorPower);
-	
-		delay(50);  // short delay to give motors a chance to respond.
-	}
-	// now apply "brakes" to stop the motors.
-	motors.brake();
-    }
   
 
 
