@@ -33,7 +33,7 @@
 	        
   
 #####Use this function to make the redbot turn a certain amount in degrees. (redbot as seconds hand competition)  
-    void turnDegreees(int degrees, int motorPower)
+    void turnDegrees(int degrees, int motorPower)
     {
     	float wheelbase = 6.181;
     	float turnCircumfrence = wheelbase*PI;
