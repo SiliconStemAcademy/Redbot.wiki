@@ -33,34 +33,37 @@
 	        
   
 #####Use this function to make the redbot turn a certain amount in degrees. (redbot as seconds hand competition)  
-    void turnDegrees(int degrees, int motorPower)
-    {
-    	float wheelbase = 6.181;
-    	float turnCircumfrence = wheelbase*PI;
-    	long rCount = 0;
-    	long targetCount;
-    	float numRev;
-   	
-	numRev = (((degrees/360)*turnCircumfrence) / wheelCirc);  // calculate the target # of rotations
-	targetCount = numRev * countsPerRev;    // calculate the target count
-	
-	encoder.clearEnc(BOTH);    // clear the encoder count
-	delay(100);  // short delay before starting the motors.
-  
-	motors.pivot(motorPower);  // start motors 
+    void turnDegrees(float degrees, int motorPower)
+{
+    float wheelbase = 6.181;
+    float turnCircumfrence = wheelbase*PI;
+   unsigned long rCount = 0;
+   unsigned long lCount = 0;
+    long targetCount;
+    float numRev;
 
-	while ((rCount < targetCount))
-	{
-		// while the right encoder is less than the target count wait -- this is a holding loop.
-		rCount = encoder.getTicks(RIGHT);
-		
-		motors.drive(motorPower);
-	
-		delay(50);  // short delay to give motors a chance to respond.
-	}
-	// now apply "brakes" to stop the motors.
-	motors.brake();
-    }
+numRev = 2.27 * (degrees/360);  //OLD CODE: (((degrees/360)*turnCircumfrence)/wheelCirc);
+targetCount = numRev * countsPerRev;    // calculate the target count
+
+encoder.clearEnc(BOTH);    // clear the encoder count
+delay(100);  // short delay before starting the motors.
+
+motors.pivot(motorPower);  // start motors 
+
+while ((rCount < targetCount)||(lCount < targetCount))
+{
+    // while the right encoder is less than the target count wait -- this is a holding loop.
+    rCount = abs(encoder.getTicks(RIGHT));
+    Serial.println(encoder.getTicks(RIGHT));
+    lCount = abs(encoder.getTicks(LEFT));
+
+    motors.pivot(motorPower);
+
+    delay(50);  // short delay to give motors a chance to respond.
+}
+// now apply "brakes" to stop the motors.
+motors.brake();
+}
   
 #####Make Redbot move in a straight line by using the encoders to self compensate for irregularities in the motors.  
     
