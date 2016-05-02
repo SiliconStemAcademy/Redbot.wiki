@@ -1,20 +1,17 @@
 #Command 09: Obstacle Avoidance and Navigation w/ Touch Sensors
-###Redbot turns around when bump sensors are pressed.
-
-    void bumperAvoid()
+###Redbot turns around when either bump sensors is pressed.
+    void loopAfterButtonPress()
     {
-        motors.drive(100);
-        if (bumperL.read() == true) // left side is bumped/
-        { 
-            reverse();    // backs up
-            right();  // turns
-        }
-
-        if (bumperR.read == true) // right side is bumped/
-        { 
-            reverse();   // backs up
-            left();  // turns
-        }
+	if(rightBumperPressed()||leftBumperPressed())
+	{
+		reverse(100);
+		turnRight(180);
+	}
+	else
+	{
+		forward(150);
+		
+	}
     }
   
 ####Challenge 1: Make redbot drive forward and stop when it bumps something
