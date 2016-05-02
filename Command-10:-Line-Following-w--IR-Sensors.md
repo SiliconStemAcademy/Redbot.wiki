@@ -1,6 +1,7 @@
 #Command 10: Line Following w/ IR Sensors
 
 Follow a line  
+  
     int lastTurn;
     void loopAfterButtonPress()
     {
@@ -11,15 +12,15 @@ Follow a line
 	    }
 	    else if(rightSensorCheck())
 	    {
-		turnLeft(10);
-		delay(50);
-		lastTurn = 1;
+		    turnLeft(10);
+		    delay(50);
+		    lastTurn = 1;
 	    }
 	    else if(leftSensorCheck())
 	    {
-		turnRight(10);
-		delay(50);
-		lastTurn = 2;
+		    turnRight(10);
+		    delay(50);
+		    lastTurn = 2;
 	    }
 	    else
 	    {
