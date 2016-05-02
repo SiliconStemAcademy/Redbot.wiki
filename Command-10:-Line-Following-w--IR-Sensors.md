@@ -24,14 +24,14 @@ Follow a line
 	    }
 	    else
 	    {
-		if(lastTurn==1)
-		{
-			turnLeft(6);
-		}
-		if(lastTurn==2)
-		{
-			turnRight(6);
-		}
+		    if(lastTurn==1)
+		    {
+			    turnLeft(6);
+		    }
+		    if(lastTurn==2)
+		    {
+			    turnRight(6);
+		    }
 	    }
     }
   
