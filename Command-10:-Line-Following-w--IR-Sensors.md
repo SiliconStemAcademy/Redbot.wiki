@@ -35,26 +35,27 @@ Follow a line
 	    }
     }
   
-
-if(rightSensorCheck())
-	{
-		turnLeft(10);
-		delay(50);
-		lastTurn = 1;
-	}
-	else if(centerSensorCheck() )
-	{
-			forward(70);
-			delay(50);
-	}
-	if(leftSensorCheck())
-	{
-		turnRight(10);
-		delay(50);
-		lastTurn = 2;
-	}
-	else if(centerSensorCheck() )
-	{
-		forward(70);
-		delay(50);
-	}
+#  
+    if(rightSensorCheck())
+	    {
+		    turnLeft(10);
+		    delay(50);
+		     lastTurn = 1;
+	    }
+	    else if(centerSensorCheck() )
+	     {
+			    forward(70);
+			    delay(50);
+	    }
+	    if(leftSensorCheck())
+	    {
+		    turnRight(10);
+		    delay(50);
+		    lastTurn = 2;
+	    }
+	    else if(centerSensorCheck() )
+	    {
+		    forward(70);
+		    delay(50);
+	    }
+     }  
