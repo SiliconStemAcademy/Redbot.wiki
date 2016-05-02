@@ -9,8 +9,12 @@ leftBumperNotPressed();
 rightBumperPressed();  
 rightBumperNotPressed();  
 
-leftSensorRead();  
-rightSensorRead();  
+leftSensorRead();
+centerSensorRead();  
+rightSensorRead();
+leftSensorCheck();
+centerSensorCheck();  
+rightSensorCheck();  
   
 lightOn();  
 lightOff();  
