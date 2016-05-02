@@ -2,16 +2,16 @@
 ###Redbot turns around when either bump sensors is pressed.
     void loopAfterButtonPress()
     {
-	if(rightBumperPressed()||leftBumperPressed())
-	{
-		reverse(100);
-		turnRight(180);
-	}
-	else
-	{
-		forward(150);
+	    if(rightBumperPressed()||leftBumperPressed())
+	    {
+		    reverse(100);
+		    turnRight(180);
+	    }
+	    else
+	    {
+		    forward(150);
 		
-	}
+	    }
     }
   
 ####Challenge 1: Make redbot drive forward and stop when it bumps something
