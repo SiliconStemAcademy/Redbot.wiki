@@ -19,7 +19,7 @@ Follow a line
 	    {
 		    turnRight(10);
 		    delay(50);
-		    lastTurn = 2;
+
 	    }
 	    else if(centerSensorCheck() )
 	    {
