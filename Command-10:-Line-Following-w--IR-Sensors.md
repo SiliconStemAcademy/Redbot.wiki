@@ -1,4 +1,8 @@
 #Command 10: Line Following w/ IR Sensors
+
+###Reading the Sensor
+
+  
 ###Edge Avoidance
     void loopAfterButtonPress()
     {
