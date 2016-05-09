@@ -1,5 +1,5 @@
 #Command 10: Line Following w/ IR Sensors
-#Edge Avoidance
+###Edge Avoidance
     void loopAfterButtonPress()
     {
     	if(centerSensorRead()>900 || rightSensorRead()>900 || leftSensorRead()>900 )
@@ -12,7 +12,7 @@
   
   
       
-#  Follow a line
+###Follow a line
     void loopAfterButtonPress()
     {
     	if(centerSensorRead()>900 )
