@@ -7,14 +7,14 @@
 
 ###How an Accelerometer works  
     http://hackaday.com/2012/05/22/the-engineer-guy-explains-how-mems-accelerometer-chips-work/      
-##Accelerometer Functions 
+###Accelerometer Functions 
     angleXZ();   //Returns the angle of the Redbot, nose up/down
     angleYZ();   //Returns the angle of the Redbot, barrel roll left/right
     checkAccelBump();   //returns true if accelerometer exceeds threshold since last check
     
     void accelBumperInterrupt() //Function triggers when accelerometer exceeds threshold  
 
-##Usage  
+###Usage  
     if( angleXZ() > 45 )
     {
         stop();
