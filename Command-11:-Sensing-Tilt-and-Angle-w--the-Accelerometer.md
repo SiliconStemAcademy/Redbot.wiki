@@ -7,9 +7,9 @@ http://hackaday.com/2012/05/22/the-engineer-guy-explains-how-mems-accelerometer-
 ##Use accelerometer to react to redbot being at certain angles  
     angleXZ();   //Returns the angle of the Redbot, nose up/down
     angleYZ();   //Returns the angle of the Redbot, barrel roll left/right
-    checkAccelBump();   //returns true if accelerometer has exceeded threshold since last checked
+    checkAccelBump();   //returns true if accelerometer exceeds threshold since last check
     
-    void accelBumperInterrupt() //Put commands in this function to trigger when accelerometer exceeds threshold  
+    void accelBumperInterrupt() //Function triggers when accelerometer exceeds threshold  
 
 ##Usage  
     if( angleXZ() > 45 )
