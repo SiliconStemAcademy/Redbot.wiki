@@ -1,6 +1,6 @@
 #LED Blink
 
-    void loopAfterButtonPress()
+    void mainFunction()
     {
         ledOn();
         delay(500);
@@ -8,3 +8,4 @@
         delay(500);
     }
   
+mainFunction runs and loops after user button D12 is pressed.
