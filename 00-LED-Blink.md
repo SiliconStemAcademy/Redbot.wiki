@@ -2,10 +2,13 @@
 
     void mainFunction()
     {
-        ledOn();
-        delay(500);
-        ledOff();
-        delay(500);
+        while(true)  //infinite while() loop
+        {
+            ledOn();      //turns led on
+            delay(500);   //wait half a second (500ms)
+            ledOff();     //turn led off
+            delay(500);
+        }
     }
   
-mainFunction runs and loops after user button D12 is pressed.
+mainFunction runs after user button D12 is pressed.
