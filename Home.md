@@ -1,20 +1,30 @@
 #Course Objectives 
+    1.Identify and explain the operation of different robotic sensors.  
+    2.Interact with and develop code using the Arduino ecosystem.   
+    3.Write embedded software (firmware) that uses sensor input to control the Sparkfun Redbot autonomously.  
+  
+###Course Overview
+#####Day 1
+Introductions    
+LED Blink    
+Buzzer  
+Basic Movement   
+#####Day 2
+Advanced Movement   
+Manual Maze   
+Intelligent Free Roam  
+Go Around the Object   
+#####Day 3
+Reading IR Sensor Data   
+Basic Line Following Program  
+Line Following Race  
+#####Day 4
+Reading the accelerometer tilt sensor data.  
+Stop on Ramp Program   
+Accelerometer Jolt Detection Program   
+Introduction to Final Challenge  
+#####Day 5
+Final Challenge   
 
-###CHALLENGES
 
-Command 00: The Blank Sketch  
-Command 01: The Help File  
-Command 02: Making an LED Blink, Using the Buzzer  //make a song                                       
-Command 04: Basic Movement w/ delay(), Chaining Commands, Start on Button Press            //square dance            
-Command 08: Advanced Movement w Encoders                          //perfect distance   
-Command 09: Obstacle Avoidance and Navigation w Touch Sensors     //Walled maze      
-Command 10: IR read, Line Following/Avoiding w IR Sensors           //Line following maze  
-Command 11: Sensing Tilt and Angle w/ the Accelerometer           //sing a song when traveling up-hill   
 
-###Redbot Game  
-
-Command 00:Intro to blank sketch and Redbot's health  
-Command 01:Moving Redbot to retrieve resources and return home.  
-Command 02:Helping Redbot remember which direction home is.  
-Command 03:Using Redbot's line avoidance systems.  
-Command 04:Detecting when Redbot is on a ramp.  
