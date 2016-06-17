@@ -1,4 +1,6 @@
 #LED Blink
+######Demonstrate how to upload a code to the Redbot.  
+  
     void mainFunction()
     {
         blink();
