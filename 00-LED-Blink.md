@@ -1,5 +1,15 @@
 #LED Blink
-
+    void mainFunction()
+    {
+        blink();
+    }
+  
+#  
+    void mainFunction()
+    {
+        blink(200);
+    }
+#  
     void mainFunction()
     {
         while(true)  //infinite while() loop
