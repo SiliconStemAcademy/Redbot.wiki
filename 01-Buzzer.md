@@ -5,7 +5,7 @@
 		tone(pitch);  //make a sound by repeating this line of code
 	}
 	
-	# 
+#   
 	void mainFunction()
 	{
 		mybuzzerSound();
