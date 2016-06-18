@@ -36,15 +36,15 @@
                         }
                         else
                         {
-			    if(irLeft > threshold && irRight < threshold)
-			    {
-				    speedR = speedR + 25;
-			    }
-			    else if(irRight > threshold && irLeft < threshold)
-			    {
-			    	    speedL = speedL + 25;
-			    }
-                        }
+			        if(irLeft > threshold && irRight < threshold)
+			        {
+			    	    speedR = speedR + 25;
+			        }
+			        else if(irRight > threshold && irLeft < threshold)
+			        {
+		    	    	    speedL = speedL + 25;
+			        }
+                         }
 		} 
 	}
 #####Line Following Race
