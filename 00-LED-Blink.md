@@ -1,4 +1,10 @@
 #LED Blink
+    PROGRAMMING OBJECTIVES
+    1. Use the mainFunction()
+    2. Define function
+    3. Define syntax
+    4. Syntax of a function
+  
 ######Demonstrate how to upload a code to the Redbot.  
   
     void mainFunction()
