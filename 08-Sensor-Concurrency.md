@@ -71,8 +71,8 @@
 		 
 	 }
 
-#####Final Challenge
-Follow the line, go around the obstacle, and stop on the ramp
+#####Final Challenge  
+Follow the line, go around the obstacle, and stop on the ramp  
         void mainFunction()
 	{
 		while(accelNoseAngle < 0.5)
