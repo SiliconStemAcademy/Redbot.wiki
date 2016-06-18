@@ -13,7 +13,7 @@
 	{
 		while(true)
 		{
-			checkBumpSensor();
+			checkBump();
 			if(rightBumpSensor == true)
 			{
 				ledOn();
