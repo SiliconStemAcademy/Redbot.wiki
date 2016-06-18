@@ -6,8 +6,8 @@
 		checkAccel();
 		while(accelNoseAngle < 0.5)
 		{
-			drive();
+			drive();  //leftFwd(); rightFwd();
 		}
-		leftStop(); rightStop();
+		leftOff(); rightOff();
 		delay(100);
 	}
