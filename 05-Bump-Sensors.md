@@ -84,7 +84,9 @@ void mainFunction()
 		}
 	}
 ####CHALLENGE: Go around the object
-    Write a program that drives the robot forward until it bumps the box. When it bumps the box it should go around the   box.
+    Write a program that drives the robot forward until it bumps the box. 
+    When it bumps the box it should go around the   box.  
+#
 void mainFunction()
 	{
 		while(true)
