@@ -5,34 +5,34 @@
   
 #  
     DU WEEKEND
-	Intro to microcontrollers and Arduino
-	Basic Movement,
+	-Intro to microcontrollers and Arduino
+	-Basic Movement,
 		Intro to tank steering
 		define: forward()
 		introduce variable: int time;
 		define: forward(time)
 		Manual Maze #1
-	Bump Sensor, 
+	-Bump Sensor, 
 		How it works
 		Turn LED on w/ bump sensor
 		Boolean Logic
 		Intelligent free roam
 		Go around the object
-	IR Sensors
+	-IR Sensors
 		How it Works
 		Reading IR Sensor
 		Edge Avoidance
 		Line Following  <-- introduce speed
 		Line Following Race
-	Encoders
+	-Encoders
 		How it works
 		Advanced movement: driveStraight(speed,distance) turnDegrees(degrees)
 		Manual maze #2
-	Accelerometer
+	-Accelerometer
 		How it works
 		Stop on ramp
-	Sensor Concurrency <-- Encoders will fight Line following
-		What sensor takes precedent?
+	-Sensor Concurrency 
+		What sensor takes precedent? Encoders will fight Line following
 		Calculating all sensors then doing actions
 		Final Challenge
   
