@@ -9,7 +9,7 @@
 
     functions:
 #####Turn LED on w/ bump sensor
-void mainFunction()
+    void mainFunction()
 	{
 		while(true)
 		{
@@ -26,7 +26,7 @@ void mainFunction()
 		
 	}
 #####Boolean Logic
-void mainFunction()
+    void mainFunction()
 	{
 		while(true)
 		{
@@ -43,7 +43,7 @@ void mainFunction()
 		
 	}
 #####Intelligent free roam
-void mainFunction()
+    void mainFunction()
 	{
 		while(true)
 		{
@@ -87,7 +87,7 @@ void mainFunction()
     Write a program that drives the robot forward until it bumps the box. 
     When it bumps the box it should go around the   box.  
 #
-void mainFunction()
+    void mainFunction()
 	{
 		while(true)
 		{
