@@ -26,7 +26,7 @@
 		Line Following Race
 	-Encoders
 		How it works
-		Advanced movement: driveStraight(speed,distance) turnDegrees(degrees)
+		Advanced movement: driveStraight(speed,distance) 
 		Manual maze #2
 	-Accelerometer
 		How it works
