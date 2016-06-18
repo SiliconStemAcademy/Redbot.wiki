@@ -4,7 +4,7 @@
     3.Write embedded software (firmware) that uses sensor input to control the Sparkfun Redbot autonomously.  
   
 #  
-DU WEEKEND
+    DU WEEKEND
 	Intro to microcontrollers and Arduino
 	Basic Movement,
 		Intro to tank steering
