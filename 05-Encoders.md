@@ -6,7 +6,7 @@
 		int speedR = speed;
 		encoderReset();
 		rightFwd(speedR); leftFwd(speedL);  //start motors
-		while(rightEncoderTicks < 400 && leftEncoderTicks < 400) //wait until encoderTicks, this replaces our delay
+		while(rightEncoderTicks < distance && leftEncoderTicks < distance) //wait until encoderTicks, this replaces our delay
 		{
 			if(rightEncoderTicks>leftEncoderTicks)
 			{
