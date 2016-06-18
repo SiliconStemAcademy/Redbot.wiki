@@ -22,6 +22,7 @@
 				speedL = speed;
 			}
 			rightFwd(speedR); leftFwd(speedL); 
+                        checkEncoders();
 		}			
 		rightOff(); leftOff();
 	}
