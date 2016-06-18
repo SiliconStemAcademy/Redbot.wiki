@@ -1,4 +1,4 @@
-#05 Bump Sensors
+#Bump Sensors
     PROGRAMMING OBJECTIVES
     1. Understand Bump Sensors
     2. if/else
