@@ -4,7 +4,7 @@
 	void mainFunction()
 	{
 		checkAccel();
-		while(accelerometerNoseAngle < 0.5)
+		while(accelNoseAngle < 0.5)
 		{
 			drive();
 		}
