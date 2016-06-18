@@ -1,4 +1,5 @@
 #Buzzer
+#####Demonstrate the speed of the processor and necessity of delay()
     void mainFunction()
 	{	
 		tone(pitch);  //make a sound by repeating this line of code
