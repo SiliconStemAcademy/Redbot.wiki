@@ -1,1 +1,0 @@
-#Introduction: The Blank Sketch
