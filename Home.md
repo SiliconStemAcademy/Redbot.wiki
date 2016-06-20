@@ -42,8 +42,7 @@ Introductions
 LED Blink    
 Buzzer  
 Basic Movement   
-#####Day 2
-Advanced Movement   
+#####Day 2 
 Manual Maze   
 Intelligent Free Roam  
 Go Around the Object   
@@ -51,10 +50,12 @@ Go Around the Object
 Reading IR Sensor Data   
 Basic Line Following Program  
 Line Following Race  
-#####Day 4
+#####Day 4  
+Advanced Movement
 Reading the accelerometer tilt sensor data.  
 Stop on Ramp Program   
-Accelerometer Jolt Detection Program   
+Accelerometer Jolt Detection Program  
+Advanced Movement
 Introduction to Final Challenge  
 #####Day 5
 Final Challenge   
